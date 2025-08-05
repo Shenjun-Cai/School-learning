@@ -1,0 +1,4 @@
+#BlueJ class context
+comment0.target=Constants
+comment0.text=\r\n\ Class\ Constants\ contains\ the\ grid\ size\ and\ number\ of\ mines\ of\ the\ three\r\n\ game\ levels\:\ Beginner,\ Intermediate\ and\ Expert.\ Classes\ requiring\ these\r\n\ values\ can\ statically\ import\ this\ class.\r\n
+numComments=1
